@@ -1,12 +1,1 @@
-# Changelog
-
-All changes to this case study submission are recorded here. Dates are ISO 8601.
-
-## 2026-12-21
-
-### Added
-- Repository created for the Chowdeck Operations Associate case study.
-- Submission PDF (16 pages) covering rider supply, vendor readiness and the CDS activation experiment.
-- Four calculation workbooks (XLSX) saved from the Google Sheets linked in the PDF, with formulas preserved: rider requirements, vendor activation projection, CAC and payback, week-2 review.
-- Release `submission-v1.0` with a stable download link for the PDF, so downloads can be counted.
-- README describing scope, key judgements and the disclosure that the scenario figures come from the employer's brief.
+{"name":"CHANGELOG.md","path":"CHANGELOG.md","sha":"cb2a37b9a9291ae254cdc4b43783bac7bf589aa8","size":702,"url":"https://api.github.com/repos/don-makav3li666/chowdeck-operations-case-study/contents/CHANGELOG.md?ref=main","html_url":"https://github.com/don-makav3li666/chowdeck-operations-case-study/blob/main/CHANGELOG.md","git_url":"https://api.github.com/repos/don-makav3li666/chowdeck-operations-case-study/git/blobs/cb2a37b9a9291ae254cdc4b43783bac7bf589aa8","download_url":"https://raw.githubusercontent.com/don-makav3li666/chowdeck-operations-case-study/main/CHANGELOG.md","type":"file","content":"IyBDaGFuZ2Vsb2cKCkFsbCBjaGFuZ2VzIHRvIHRoaXMgY2FzZSBzdHVkeSBz\ndWJtaXNzaW9uIGFyZSByZWNvcmRlZCBoZXJlLiBEYXRlcyBhcmUgSVNPIDg2\nMDEuCgojIyAyMDI2LTEyLTIxCgojIyMgQWRkZWQKLSBSZXBvc2l0b3J5IGNy\nZWF0ZWQgZm9yIHRoZSBDaG93ZGVjayBPcGVyYXRpb25zIEFzc29jaWF0ZSBj\nYXNlIHN0dWR5LgotIFN1Ym1pc3Npb24gUERGICgxNiBwYWdlcykgY292ZXJp\nbmcgcmlkZXIgc3VwcGx5LCB2ZW5kb3IgcmVhZGluZXNzIGFuZCB0aGUgQ0RT\nIGFjdGl2YXRpb24gZXhwZXJpbWVudC4KLSBGb3VyIGNhbGN1bGF0aW9uIHdv\ncmtib29rcyAoWExTWCkgc2F2ZWQgZnJvbSB0aGUgR29vZ2xlIFNoZWV0cyBs\naW5rZWQgaW4gdGhlIFBERiwgd2l0aCBmb3JtdWxhcyBwcmVzZXJ2ZWQ6IHJp\nZGVyIHJlcXVpcmVtZW50cywgdmVuZG9yIGFjdGl2YXRpb24gcHJvamVjdGlv\nbiwgQ0FDIGFuZCBwYXliYWNrLCB3ZWVrLTIgcmV2aWV3LgotIFJlbGVhc2Ug\nYHN1Ym1pc3Npb24tdjEuMGAgd2l0aCBhIHN0YWJsZSBkb3dubG9hZCBsaW5r\nIGZvciB0aGUgUERGLCBzbyBkb3dubG9hZHMgY2FuIGJlIGNvdW50ZWQuCi0g\nUkVBRE1FIGRlc2NyaWJpbmcgc2NvcGUsIGtleSBqdWRnZW1lbnRzIGFuZCB0\naGUgZGlzY2xvc3VyZSB0aGF0IHRoZSBzY2VuYXJpbyBmaWd1cmVzIGNvbWUg\nZnJvbSB0aGUgZW1wbG95ZXIncyBicmllZi4K\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/don-makav3li666/chowdeck-operations-case-study/contents/CHANGELOG.md?ref=main","git":"https://api.github.com/repos/don-makav3li666/chowdeck-operations-case-study/git/blobs/cb2a37b9a9291ae254cdc4b43783bac7bf589aa8","html":"https://github.com/don-makav3li666/chowdeck-operations-case-study/blob/main/CHANGELOG.md"}}
